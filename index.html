@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Avengers · Doomsday — Multiverse Archive</title>
+    <meta name="theme-color" content="#050708" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header id="head"></header>
+    <main id="view"></main>
+    <footer id="foot"></footer>
+    <div id="burst" hidden role="dialog" aria-label="Power effect">
+      <canvas id="fx"></canvas>
+      <div class="fxLabel" id="label"></div>
+      <button id="skip" data-do="skip">Skip effect</button>
+    </div>
+    <noscript>Please enable JavaScript to open the character archive.</noscript>
+    <!-- Load the data and effect functions before the main interface. -->
+    <script src="./characters.js"></script>
+    <script src="./comics.js"></script>
+    <script src="./effects.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
